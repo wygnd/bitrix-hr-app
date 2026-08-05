@@ -11,7 +11,7 @@ const params = new URLSearchParams(window.location.search)
 
 const auth = params.get('member_id')
 
-let routes = [
+const routes = [
 	{path: '/not-found', component: NotFound},
 ];
 

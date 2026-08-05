@@ -1,13 +1,12 @@
-<script setup lang="ts">
-import {ref} from "vue";
-
-const isInit = ref<boolean>(true);
-
-</script>
+<script setup lang="ts"></script>
 
 <template>
-  <B24App v-if="isInit">
-    <B24Container>
+  <B24App>
+    <B24Container
+        :b24ui="{
+          base: 'max-w-[1800px] px-0- sm:px-0- lg:px-0-',
+      }"
+    >
       <RouterView/>
     </B24Container>
   </B24App>

@@ -302,7 +302,7 @@ async function reinitComponent() {
     <h1 class="mb-6 text-4xl font-extrabold leading-none tracking-tight  md:text-5xl lg:text-6xl dark:text-white text-center">
       Вакансии
     </h1>
-    <ul class="grid grid-cols-3 gap-2.5">
+    <ul class="grid grid-cols-5 gap-2.5">
       <li v-for="({id, vacancyId, url, label, bitrixField}) in vacancies" :id="id.toString()"
           class="flex flex-col w-full items-start justify-between gap-5 p-3 bg-white border border-gray-200 rounded-lg shadow-sm dark:bg-gray-800 dark:border-gray-700">
         <div class="">
@@ -335,7 +335,7 @@ async function reinitComponent() {
               placeholder="Выберите вакансии"
               color="air-primary"
               highlight
-              size="md"
+              size="sm"
               class="w-[180px]"
               title="Выбрать новые вакансии"
           />
